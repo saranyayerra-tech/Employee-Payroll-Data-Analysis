@@ -1,0 +1,6 @@
+EmployeeID,EmployeeName,Department,JobTitle,Age,HireDate,BasicSalary,Allowances,OvertimeHours,OvertimeRate,Deductions,PerformanceRating,EmploymentStatus,OvertimePay,GrossSalary,NetSalary
+120,Siddharth Roy,Sales,Regional Manager,38,2015-09-09,70000,12000,6,300,6000,5,Active,1800,83800,77800
+119,Neha Joshi,Finance,Finance Manager,36,2016-03-14,65000,11000,2,250,5000,5,Active,500,76500,71500
+117,Aisha Patel,IT,Data Engineer,30,2020-08-19,60000,9000,7,260,4200,5,Active,1820,70820,66620
+115,Kavya Menon,HR,HR Manager,35,2017-04-03,58000,10000,3,250,4500,5,Active,750,68750,64250
+105,Pooja Verma,Sales,Sales Manager,32,2019-07-12,55000,9000,10,250,4000,5,Active,2500,66500,62500
